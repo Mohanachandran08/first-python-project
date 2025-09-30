@@ -118,5 +118,6 @@ class Dominos:
         if ch=="y":
             self.login_status=False
             print("logged out✅")
-ob=Dominos("mohan","mohanachandran@2006gmail.com",8610488900)
+ob=Dominos("mohan","naruto@gmail.com",2345678902)
+
 
